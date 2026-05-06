@@ -1,0 +1,43 @@
+.timer {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 8px 0;
+}
+
+.progress-ring {
+  transform: scaleX(-1);
+}
+
+.progress-ring-bg {
+  opacity: 0.15;
+}
+
+.progress-ring-progress {
+  filter: drop-shadow(0 0 8px #FF6B6B);
+}
+
+.timer-content {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.time-display {
+  font-family: -apple-system, 'SF Mono', monospace;
+  font-size: 64px;
+  font-weight: 200;
+  letter-spacing: -2px;
+  color: #FFFFFF;
+}
+
+.mode-label {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #FF6B6B;
+}

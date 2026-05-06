@@ -1,0 +1,46 @@
+.title-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 36px;
+  padding: 0 12px;
+  background-color: #0D0D0D;
+  -webkit-app-region: drag;
+}
+
+.title {
+  font-size: 14px;
+  font-weight: 500;
+  color: #FFFFFF;
+}
+
+.window-controls {
+  display: flex;
+  gap: 8px;
+  -webkit-app-region: no-drag;
+}
+
+.control-btn {
+  width: 20px;
+  height: 20px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+  transition: opacity 0.2s;
+}
+
+.control-btn.minimize {
+  background-color: #333333;
+  color: #FFFFFF;
+}
+
+.control-btn.close {
+  background-color: #FF6B6B;
+  color: #FFFFFF;
+}
+
+.control-btn:hover {
+  opacity: 0.8;
+}

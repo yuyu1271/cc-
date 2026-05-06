@@ -1,0 +1,44 @@
+.controls {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.control-btn {
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.control-btn.reset,
+.control-btn.skip {
+  width: 44px;
+  height: 44px;
+  background-color: #1A1A1A;
+  color: #666666;
+  font-size: 18px;
+}
+
+.control-btn.reset:hover,
+.control-btn.skip:hover {
+  background-color: #262626;
+  color: #FFFFFF;
+}
+
+.control-btn.play-pause {
+  width: 64px;
+  height: 64px;
+  background-color: #FF6B6B;
+  color: #FFFFFF;
+  font-size: 26px;
+  box-shadow: 0 4px 20px rgba(255, 107, 107, 0.3);
+}
+
+.control-btn.play-pause:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 24px rgba(255, 107, 107, 0.4);
+}
